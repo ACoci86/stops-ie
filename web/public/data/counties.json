@@ -449,7 +449,7 @@
  },
  {
   "county": "Dún Laoghaire-Rathdown",
-  "stops": 829,
+  "stops": 830,
   "surveyed": 784,
   "bbox": [
    -6.27989,
@@ -513,7 +513,7 @@
  },
  {
   "county": "Fingal",
-  "stops": 1110,
+  "stops": 1116,
   "surveyed": 1021,
   "bbox": [
    -6.45652,
@@ -897,7 +897,7 @@
  },
  {
   "county": "Laois",
-  "stops": 220,
+  "stops": 224,
   "surveyed": 182,
   "bbox": [
    -7.67734,
@@ -1153,7 +1153,7 @@
  },
  {
   "county": "Louth",
-  "stops": 405,
+  "stops": 409,
   "surveyed": 350,
   "bbox": [
    -6.58932,
@@ -1819,7 +1819,7 @@
    {
     "id": "8440B3525301",
     "name": "SETU College Street",
-    "departures": 147,
+    "departures": 143,
     "lng": -7.11542,
     "lat": 52.25331
    },
@@ -1997,37 +1997,37 @@
    {
     "id": "8350DB004132",
     "name": "Bray Main Street",
-    "departures": 328,
+    "departures": 315,
     "lng": -6.11,
     "lat": 53.2023
    },
    {
     "id": "8350DB004151",
     "name": "Bray Main Street",
-    "departures": 303,
+    "departures": 290,
     "lng": -6.11055,
     "lat": 53.20187
    },
    {
     "id": "8350DB004156",
     "name": "Seymour Road",
-    "departures": 269,
+    "departures": 256,
     "lng": -6.10361,
     "lat": 53.20497
    },
    {
     "id": "8350DB004175",
     "name": "St Fergal's Church",
-    "departures": 254,
+    "departures": 241,
     "lng": -6.12615,
     "lat": 53.18905
    },
    {
-    "id": "8350DB005092",
-    "name": "Springfield Cemetery",
-    "departures": 251,
-    "lng": -6.12906,
-    "lat": 53.18583
+    "id": "8350DB007294",
+    "name": "Cornerstone Church",
+    "departures": 239,
+    "lng": -6.10925,
+    "lat": 53.20472
    }
   ],
   "shelter": {
