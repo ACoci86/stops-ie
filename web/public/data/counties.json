@@ -2,7 +2,7 @@
  {
   "county": "Carlow",
   "stops": 139,
-  "surveyed": 111,
+  "surveyed": 117,
   "bbox": [
    -6.9871,
    52.47186,
@@ -10,6 +10,13 @@
    52.88064
   ],
   "busy_no_shelter": [
+   {
+    "id": "8210CO11115",
+    "name": "Fire Station",
+    "departures": 90,
+    "lng": -6.92273,
+    "lat": 52.83698
+   },
    {
     "id": "8210CO11098",
     "name": "Fire Station",
@@ -37,36 +44,29 @@
     "departures": 44,
     "lng": -6.93612,
     "lat": 52.83005
-   },
-   {
-    "id": "8210CO11099",
-    "name": "Green Lane",
-    "departures": 44,
-    "lng": -6.91761,
-    "lat": 52.84124
    }
   ],
   "shelter": {
    "yes": 6,
-   "no": 105
+   "no": 111
   },
   "bench": {
-   "yes": 8,
-   "no": 103
+   "yes": 7,
+   "no": 110
   },
   "rtpi": {
    "yes": 0,
-   "no": 111
+   "no": 117
   },
   "wheelchair": {
-   "yes": 56,
-   "no": 55
+   "yes": 60,
+   "no": 57
   }
  },
  {
   "county": "Cavan",
   "stops": 269,
-  "surveyed": 248,
+  "surveyed": 250,
   "bbox": [
    -8.01518,
    53.77583,
@@ -112,25 +112,25 @@
   ],
   "shelter": {
    "yes": 17,
-   "no": 231
+   "no": 233
   },
   "bench": {
-   "yes": 24,
-   "no": 224
+   "yes": 25,
+   "no": 225
   },
   "rtpi": {
    "yes": 0,
-   "no": 248
+   "no": 250
   },
   "wheelchair": {
-   "yes": 99,
-   "no": 149
+   "yes": 97,
+   "no": 153
   }
  },
  {
   "county": "Clare",
   "stops": 538,
-  "surveyed": 474,
+  "surveyed": 486,
   "bbox": [
    -9.93012,
    52.56088,
@@ -176,25 +176,25 @@
   ],
   "shelter": {
    "yes": 38,
-   "no": 436
+   "no": 448
   },
   "bench": {
-   "yes": 55,
-   "no": 419
+   "yes": 54,
+   "no": 432
   },
   "rtpi": {
    "yes": 2,
-   "no": 472
+   "no": 484
   },
   "wheelchair": {
-   "yes": 244,
-   "no": 230
+   "yes": 249,
+   "no": 237
   }
  },
  {
   "county": "Cork",
   "stops": 868,
-  "surveyed": 737,
+  "surveyed": 750,
   "bbox": [
    -10.15497,
    51.45159,
@@ -239,26 +239,26 @@
    }
   ],
   "shelter": {
-   "yes": 111,
-   "no": 626
+   "yes": 116,
+   "no": 634
   },
   "bench": {
-   "yes": 109,
-   "no": 628
+   "yes": 113,
+   "no": 637
   },
   "rtpi": {
    "yes": 1,
-   "no": 736
+   "no": 749
   },
   "wheelchair": {
-   "yes": 364,
-   "no": 373
+   "yes": 359,
+   "no": 391
   }
  },
  {
   "county": "Cork City",
   "stops": 918,
-  "surveyed": 767,
+  "surveyed": 774,
   "bbox": [
    -8.63367,
    51.84732,
@@ -304,25 +304,25 @@
   ],
   "shelter": {
    "yes": 249,
-   "no": 518
+   "no": 525
   },
   "bench": {
    "yes": 229,
-   "no": 538
+   "no": 545
   },
   "rtpi": {
    "yes": 54,
-   "no": 713
+   "no": 720
   },
   "wheelchair": {
-   "yes": 674,
-   "no": 93
+   "yes": 678,
+   "no": 96
   }
  },
  {
   "county": "Donegal",
   "stops": 474,
-  "surveyed": 339,
+  "surveyed": 345,
   "bbox": [
    -8.77032,
    54.47613,
@@ -368,25 +368,25 @@
   ],
   "shelter": {
    "yes": 13,
-   "no": 326
+   "no": 332
   },
   "bench": {
-   "yes": 46,
-   "no": 293
+   "yes": 48,
+   "no": 297
   },
   "rtpi": {
    "yes": 0,
-   "no": 339
+   "no": 345
   },
   "wheelchair": {
    "yes": 60,
-   "no": 279
+   "no": 285
   }
  },
  {
   "county": "Dublin City",
-  "stops": 2180,
-  "surveyed": 1945,
+  "stops": 2181,
+  "surveyed": 1951,
   "bbox": [
    -6.38149,
    53.30249,
@@ -431,20 +431,20 @@
    }
   ],
   "shelter": {
-   "yes": 561,
-   "no": 1384
+   "yes": 563,
+   "no": 1388
   },
   "bench": {
-   "yes": 481,
-   "no": 1464
+   "yes": 480,
+   "no": 1471
   },
   "rtpi": {
    "yes": 429,
-   "no": 1516
+   "no": 1522
   },
   "wheelchair": {
-   "yes": 1696,
-   "no": 249
+   "yes": 1699,
+   "no": 252
   }
  },
  {
@@ -495,8 +495,8 @@
    }
   ],
   "shelter": {
-   "yes": 265,
-   "no": 519
+   "yes": 266,
+   "no": 518
   },
   "bench": {
    "yes": 262,
@@ -514,7 +514,7 @@
  {
   "county": "Fingal",
   "stops": 1116,
-  "surveyed": 1021,
+  "surveyed": 1023,
   "bbox": [
    -6.45652,
    53.36077,
@@ -559,26 +559,26 @@
    }
   ],
   "shelter": {
-   "yes": 177,
-   "no": 844
+   "yes": 178,
+   "no": 845
   },
   "bench": {
-   "yes": 186,
+   "yes": 188,
    "no": 835
   },
   "rtpi": {
-   "yes": 67,
-   "no": 954
+   "yes": 68,
+   "no": 955
   },
   "wheelchair": {
-   "yes": 764,
-   "no": 257
+   "yes": 768,
+   "no": 255
   }
  },
  {
   "county": "Galway",
   "stops": 575,
-  "surveyed": 464,
+  "surveyed": 476,
   "bbox": [
    -10.11227,
    53.01454,
@@ -587,20 +587,6 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8460B0555451",
-    "name": "Medtronic",
-    "departures": 97,
-    "lng": -8.99119,
-    "lat": 53.30083
-   },
-   {
-    "id": "8460B0555441",
-    "name": "Celestica",
-    "departures": 97,
-    "lng": -8.99441,
-    "lat": 53.30319
-   },
-   {
     "id": "8460B555461",
     "name": "Medtronic",
     "departures": 95,
@@ -608,41 +594,55 @@
     "lat": 53.30108
    },
    {
-    "id": "8470B5260101",
-    "name": "Oranmore Centre",
-    "departures": 35,
-    "lng": -8.92995,
-    "lat": 53.26734
+    "id": "8470B6311301",
+    "name": "Clarinbridge",
+    "departures": 30,
+    "lng": -8.88077,
+    "lat": 53.22862
    },
    {
-    "id": "8470CL11524",
-    "name": "Tuam Holy Cross College",
-    "departures": 32,
-    "lng": -8.85041,
-    "lat": 53.51706
+    "id": "8470B577661",
+    "name": "Clarinbridge",
+    "departures": 30,
+    "lng": -8.88058,
+    "lat": 53.22899
+   },
+   {
+    "id": "8470B530181",
+    "name": "Leacht Seoirse",
+    "departures": 26,
+    "lng": -8.93159,
+    "lat": 53.35631
+   },
+   {
+    "id": "8470B533631",
+    "name": "Leacht Seoirse",
+    "departures": 26,
+    "lng": -8.93127,
+    "lat": 53.35681
    }
   ],
   "shelter": {
-   "yes": 32,
-   "no": 432
+   "yes": 37,
+   "no": 439
   },
   "bench": {
-   "yes": 54,
-   "no": 410
+   "yes": 60,
+   "no": 416
   },
   "rtpi": {
    "yes": 0,
-   "no": 464
+   "no": 476
   },
   "wheelchair": {
-   "yes": 139,
-   "no": 325
+   "yes": 142,
+   "no": 334
   }
  },
  {
   "county": "Galway City",
   "stops": 442,
-  "surveyed": 343,
+  "surveyed": 345,
   "bbox": [
    -9.12936,
    53.25749,
@@ -687,26 +687,26 @@
    }
   ],
   "shelter": {
-   "yes": 140,
-   "no": 203
+   "yes": 141,
+   "no": 204
   },
   "bench": {
-   "yes": 131,
-   "no": 212
+   "yes": 132,
+   "no": 213
   },
   "rtpi": {
-   "yes": 24,
-   "no": 319
+   "yes": 25,
+   "no": 320
   },
   "wheelchair": {
-   "yes": 315,
-   "no": 28
+   "yes": 316,
+   "no": 29
   }
  },
  {
   "county": "Kerry",
   "stops": 320,
-  "surveyed": 259,
+  "surveyed": 260,
   "bbox": [
    -10.46157,
    51.76827,
@@ -751,26 +751,26 @@
    }
   ],
   "shelter": {
-   "yes": 19,
+   "yes": 20,
    "no": 240
   },
   "bench": {
    "yes": 22,
-   "no": 237
+   "no": 238
   },
   "rtpi": {
    "yes": 0,
-   "no": 259
+   "no": 260
   },
   "wheelchair": {
-   "yes": 113,
-   "no": 146
+   "yes": 115,
+   "no": 145
   }
  },
  {
   "county": "Kildare",
   "stops": 639,
-  "surveyed": 553,
+  "surveyed": 558,
   "bbox": [
    -7.06609,
    52.91237,
@@ -816,25 +816,25 @@
   ],
   "shelter": {
    "yes": 96,
-   "no": 457
+   "no": 462
   },
   "bench": {
-   "yes": 92,
-   "no": 461
+   "yes": 93,
+   "no": 465
   },
   "rtpi": {
    "yes": 14,
-   "no": 539
+   "no": 544
   },
   "wheelchair": {
-   "yes": 299,
-   "no": 254
+   "yes": 296,
+   "no": 262
   }
  },
  {
   "county": "Kilkenny",
   "stops": 269,
-  "surveyed": 201,
+  "surveyed": 202,
   "bbox": [
    -7.60258,
    52.26214,
@@ -880,25 +880,25 @@
   ],
   "shelter": {
    "yes": 35,
-   "no": 166
+   "no": 167
   },
   "bench": {
-   "yes": 51,
-   "no": 150
+   "yes": 50,
+   "no": 152
   },
   "rtpi": {
    "yes": 5,
-   "no": 196
+   "no": 197
   },
   "wheelchair": {
-   "yes": 83,
-   "no": 118
+   "yes": 80,
+   "no": 122
   }
  },
  {
   "county": "Laois",
   "stops": 224,
-  "surveyed": 182,
+  "surveyed": 190,
   "bbox": [
    -7.67734,
    52.81797,
@@ -944,25 +944,25 @@
   ],
   "shelter": {
    "yes": 17,
-   "no": 165
+   "no": 173
   },
   "bench": {
-   "yes": 31,
-   "no": 151
+   "yes": 33,
+   "no": 157
   },
   "rtpi": {
    "yes": 0,
-   "no": 182
+   "no": 190
   },
   "wheelchair": {
-   "yes": 119,
-   "no": 63
+   "yes": 121,
+   "no": 69
   }
  },
  {
   "county": "Leitrim",
   "stops": 133,
-  "surveyed": 116,
+  "surveyed": 122,
   "bbox": [
    -8.33378,
    53.83257,
@@ -1007,26 +1007,26 @@
    }
   ],
   "shelter": {
-   "yes": 15,
-   "no": 101
+   "yes": 16,
+   "no": 106
   },
   "bench": {
    "yes": 21,
-   "no": 95
+   "no": 101
   },
   "rtpi": {
    "yes": 0,
-   "no": 116
+   "no": 122
   },
   "wheelchair": {
-   "yes": 19,
-   "no": 97
+   "yes": 16,
+   "no": 106
   }
  },
  {
   "county": "Limerick",
   "stops": 560,
-  "surveyed": 514,
+  "surveyed": 521,
   "bbox": [
    -9.30663,
    52.33966,
@@ -1071,26 +1071,26 @@
    }
   ],
   "shelter": {
-   "yes": 146,
-   "no": 368
+   "yes": 147,
+   "no": 374
   },
   "bench": {
-   "yes": 141,
-   "no": 373
+   "yes": 143,
+   "no": 378
   },
   "rtpi": {
-   "yes": 18,
-   "no": 496
+   "yes": 17,
+   "no": 504
   },
   "wheelchair": {
-   "yes": 379,
-   "no": 135
+   "yes": 372,
+   "no": 149
   }
  },
  {
   "county": "Longford",
   "stops": 121,
-  "surveyed": 83,
+  "surveyed": 103,
   "bbox": [
    -7.98947,
    53.56412,
@@ -1135,26 +1135,26 @@
    }
   ],
   "shelter": {
-   "yes": 0,
-   "no": 83
+   "yes": 2,
+   "no": 101
   },
   "bench": {
-   "yes": 4,
-   "no": 79
+   "yes": 5,
+   "no": 98
   },
   "rtpi": {
    "yes": 0,
-   "no": 83
+   "no": 103
   },
   "wheelchair": {
-   "yes": 21,
-   "no": 62
+   "yes": 23,
+   "no": 80
   }
  },
  {
   "county": "Louth",
   "stops": 409,
-  "surveyed": 350,
+  "surveyed": 353,
   "bbox": [
    -6.58932,
    53.70146,
@@ -1199,26 +1199,26 @@
    }
   ],
   "shelter": {
-   "yes": 24,
-   "no": 326
+   "yes": 25,
+   "no": 328
   },
   "bench": {
    "yes": 33,
-   "no": 317
+   "no": 320
   },
   "rtpi": {
-   "yes": 1,
-   "no": 349
+   "yes": 2,
+   "no": 351
   },
   "wheelchair": {
-   "yes": 151,
-   "no": 199
+   "yes": 147,
+   "no": 206
   }
  },
  {
   "county": "Mayo",
   "stops": 399,
-  "surveyed": 340,
+  "surveyed": 346,
   "bbox": [
    -10.12985,
    53.51098,
@@ -1241,6 +1241,13 @@
     "lat": 53.79865
    },
    {
+    "id": "8490B141641",
+    "name": "Charlestown",
+    "departures": 20,
+    "lng": -8.79486,
+    "lat": 53.96397
+   },
+   {
     "id": "8490B141761",
     "name": "Swinford",
     "departures": 19,
@@ -1253,36 +1260,29 @@
     "departures": 18,
     "lng": -9.51981,
     "lat": 53.79889
-   },
-   {
-    "id": "8490B141631",
-    "name": "Charlestown",
-    "departures": 18,
-    "lng": -8.79493,
-    "lat": 53.96397
    }
   ],
   "shelter": {
    "yes": 18,
-   "no": 322
+   "no": 328
   },
   "bench": {
    "yes": 37,
-   "no": 303
+   "no": 309
   },
   "rtpi": {
    "yes": 0,
-   "no": 340
+   "no": 346
   },
   "wheelchair": {
-   "yes": 93,
-   "no": 247
+   "yes": 95,
+   "no": 251
   }
  },
  {
   "county": "Meath",
-  "stops": 553,
-  "surveyed": 498,
+  "stops": 555,
+  "surveyed": 504,
   "bbox": [
    -7.16245,
    53.4104,
@@ -1327,26 +1327,26 @@
    }
   ],
   "shelter": {
-   "yes": 89,
-   "no": 409
+   "yes": 94,
+   "no": 410
   },
   "bench": {
-   "yes": 108,
+   "yes": 114,
    "no": 390
   },
   "rtpi": {
-   "yes": 15,
-   "no": 483
+   "yes": 17,
+   "no": 487
   },
   "wheelchair": {
-   "yes": 264,
-   "no": 234
+   "yes": 258,
+   "no": 246
   }
  },
  {
   "county": "Monaghan",
   "stops": 150,
-  "surveyed": 127,
+  "surveyed": 129,
   "bbox": [
    -7.25789,
    53.93791,
@@ -1392,25 +1392,25 @@
   ],
   "shelter": {
    "yes": 8,
-   "no": 119
+   "no": 121
   },
   "bench": {
-   "yes": 18,
-   "no": 109
+   "yes": 16,
+   "no": 113
   },
   "rtpi": {
    "yes": 1,
-   "no": 126
+   "no": 128
   },
   "wheelchair": {
-   "yes": 65,
-   "no": 62
+   "yes": 58,
+   "no": 71
   }
  },
  {
   "county": "Offaly",
   "stops": 193,
-  "surveyed": 147,
+  "surveyed": 151,
   "bbox": [
    -8.04319,
    52.87978,
@@ -1456,25 +1456,25 @@
   ],
   "shelter": {
    "yes": 6,
-   "no": 141
+   "no": 145
   },
   "bench": {
-   "yes": 17,
-   "no": 130
+   "yes": 12,
+   "no": 139
   },
   "rtpi": {
    "yes": 0,
-   "no": 147
+   "no": 151
   },
   "wheelchair": {
-   "yes": 88,
-   "no": 59
+   "yes": 73,
+   "no": 78
   }
  },
  {
   "county": "Roscommon",
   "stops": 205,
-  "surveyed": 139,
+  "surveyed": 158,
   "bbox": [
    -8.75152,
    53.32877,
@@ -1519,26 +1519,26 @@
    }
   ],
   "shelter": {
-   "yes": 7,
-   "no": 132
+   "yes": 8,
+   "no": 150
   },
   "bench": {
-   "yes": 15,
-   "no": 124
+   "yes": 17,
+   "no": 141
   },
   "rtpi": {
    "yes": 0,
-   "no": 139
+   "no": 158
   },
   "wheelchair": {
-   "yes": 45,
-   "no": 94
+   "yes": 46,
+   "no": 112
   }
  },
  {
   "county": "Sligo",
   "stops": 313,
-  "surveyed": 279,
+  "surveyed": 280,
   "bbox": [
    -9.10254,
    53.99589,
@@ -1583,26 +1583,26 @@
    }
   ],
   "shelter": {
-   "yes": 28,
+   "yes": 29,
    "no": 251
   },
   "bench": {
    "yes": 34,
-   "no": 245
+   "no": 246
   },
   "rtpi": {
    "yes": 0,
-   "no": 279
+   "no": 280
   },
   "wheelchair": {
-   "yes": 82,
-   "no": 197
+   "yes": 80,
+   "no": 200
   }
  },
  {
   "county": "South Dublin",
   "stops": 1100,
-  "surveyed": 993,
+  "surveyed": 996,
   "bbox": [
    -6.50522,
    53.22538,
@@ -1648,25 +1648,25 @@
   ],
   "shelter": {
    "yes": 226,
-   "no": 767
+   "no": 770
   },
   "bench": {
    "yes": 190,
-   "no": 803
+   "no": 806
   },
   "rtpi": {
    "yes": 66,
-   "no": 927
+   "no": 930
   },
   "wheelchair": {
-   "yes": 754,
-   "no": 239
+   "yes": 756,
+   "no": 240
   }
  },
  {
   "county": "Tipperary",
   "stops": 358,
-  "surveyed": 266,
+  "surveyed": 270,
   "bbox": [
    -8.45316,
    52.27002,
@@ -1711,26 +1711,26 @@
    }
   ],
   "shelter": {
-   "yes": 33,
-   "no": 233
+   "yes": 34,
+   "no": 236
   },
   "bench": {
    "yes": 64,
-   "no": 202
+   "no": 206
   },
   "rtpi": {
    "yes": 0,
-   "no": 266
+   "no": 270
   },
   "wheelchair": {
    "yes": 150,
-   "no": 116
+   "no": 120
   }
  },
  {
   "county": "Unknown",
   "stops": 121,
-  "surveyed": 16,
+  "surveyed": 17,
   "bbox": [
    -9.65104,
    51.81216,
@@ -1776,25 +1776,25 @@
   ],
   "shelter": {
    "yes": 2,
-   "no": 14
+   "no": 15
   },
   "bench": {
    "yes": 5,
-   "no": 11
+   "no": 12
   },
   "rtpi": {
    "yes": 0,
-   "no": 16
+   "no": 17
   },
   "wheelchair": {
    "yes": 6,
-   "no": 10
+   "no": 11
   }
  },
  {
   "county": "Waterford",
   "stops": 511,
-  "surveyed": 312,
+  "surveyed": 331,
   "bbox": [
    -8.05345,
    51.95087,
@@ -1839,26 +1839,26 @@
    }
   ],
   "shelter": {
-   "yes": 65,
-   "no": 247
+   "yes": 70,
+   "no": 261
   },
   "bench": {
-   "yes": 52,
-   "no": 260
+   "yes": 59,
+   "no": 272
   },
   "rtpi": {
-   "yes": 10,
-   "no": 302
+   "yes": 11,
+   "no": 320
   },
   "wheelchair": {
-   "yes": 129,
-   "no": 183
+   "yes": 191,
+   "no": 140
   }
  },
  {
   "county": "Westmeath",
   "stops": 289,
-  "surveyed": 242,
+  "surveyed": 252,
   "bbox": [
    -7.97248,
    53.34958,
@@ -1903,26 +1903,26 @@
    }
   ],
   "shelter": {
-   "yes": 28,
-   "no": 214
+   "yes": 27,
+   "no": 225
   },
   "bench": {
-   "yes": 28,
-   "no": 214
+   "yes": 27,
+   "no": 225
   },
   "rtpi": {
    "yes": 1,
-   "no": 241
+   "no": 251
   },
   "wheelchair": {
-   "yes": 170,
-   "no": 72
+   "yes": 178,
+   "no": 74
   }
  },
  {
   "county": "Wexford",
   "stops": 572,
-  "surveyed": 452,
+  "surveyed": 476,
   "bbox": [
    -6.96835,
    52.12474,
@@ -1967,26 +1967,26 @@
    }
   ],
   "shelter": {
-   "yes": 36,
-   "no": 416
+   "yes": 48,
+   "no": 428
   },
   "bench": {
-   "yes": 46,
-   "no": 406
+   "yes": 57,
+   "no": 419
   },
   "rtpi": {
    "yes": 0,
-   "no": 452
+   "no": 476
   },
   "wheelchair": {
-   "yes": 77,
-   "no": 375
+   "yes": 131,
+   "no": 345
   }
  },
  {
   "county": "Wicklow",
   "stops": 527,
-  "surveyed": 469,
+  "surveyed": 472,
   "bbox": [
    -6.71236,
    52.70967,
@@ -2031,20 +2031,20 @@
    }
   ],
   "shelter": {
-   "yes": 70,
-   "no": 399
+   "yes": 71,
+   "no": 401
   },
   "bench": {
-   "yes": 92,
-   "no": 377
+   "yes": 94,
+   "no": 378
   },
   "rtpi": {
    "yes": 13,
-   "no": 456
+   "no": 459
   },
   "wheelchair": {
-   "yes": 254,
-   "no": 215
+   "yes": 255,
+   "no": 217
   }
  }
 ]
