@@ -13,35 +13,35 @@
    {
     "id": "8210CO11115",
     "name": "Fire Station",
-    "departures": 90,
+    "departures": 69,
     "lng": -6.92273,
     "lat": 52.83698
    },
    {
     "id": "8210CO11098",
     "name": "Fire Station",
-    "departures": 89,
+    "departures": 68,
     "lng": -6.92286,
     "lat": 52.83703
    },
    {
     "id": "8210CO11146",
     "name": "Ashgrove",
-    "departures": 74,
+    "departures": 56,
     "lng": -6.91241,
     "lat": 52.83064
    },
    {
     "id": "8210CO11147",
     "name": "Mount Leinster Park",
-    "departures": 74,
+    "departures": 56,
     "lng": -6.9134,
     "lat": 52.83307
    },
    {
     "id": "8210B5981201",
     "name": "SETU Carlow",
-    "departures": 44,
+    "departures": 41,
     "lng": -6.93612,
     "lat": 52.83005
    }
@@ -77,35 +77,35 @@
    {
     "id": "8520B1358601",
     "name": "Cavan Bus Station",
-    "departures": 60,
+    "departures": 47,
     "lng": -7.36358,
     "lat": 53.99036
    },
    {
     "id": "8520B141451",
     "name": "Cavan Bus Station",
-    "departures": 60,
+    "departures": 46,
     "lng": -7.36329,
     "lat": 53.99022
    },
    {
     "id": "8520B141471",
     "name": "Cavan Bus Station",
-    "departures": 48,
+    "departures": 37,
     "lng": -7.36309,
     "lat": 53.99022
    },
    {
     "id": "8520B1016101",
     "name": "Training Campus",
-    "departures": 36,
+    "departures": 28,
     "lng": -7.32685,
     "lat": 53.98467
    },
    {
     "id": "8520B1015501",
     "name": "Training Campus",
-    "departures": 35,
+    "departures": 27,
     "lng": -7.32695,
     "lat": 53.98457
    }
@@ -141,37 +141,37 @@
    {
     "id": "8360B603341",
     "name": "Knox's Bridge",
-    "departures": 121,
+    "departures": 117,
     "lng": -8.9729,
     "lat": 52.84968
    },
    {
     "id": "8360B600311",
     "name": "Ennis Bóthar na Trócaire",
-    "departures": 106,
+    "departures": 105,
     "lng": -8.97819,
     "lat": 52.84316
    },
    {
-    "id": "8360B609511",
-    "name": "Bunratty",
-    "departures": 98,
-    "lng": -8.81551,
-    "lat": 52.69833
-   },
-   {
     "id": "8360B603071",
     "name": "Lifford Road",
-    "departures": 95,
+    "departures": 89,
     "lng": -8.9783,
     "lat": 52.85089
    },
    {
-    "id": "8360B337701",
-    "name": "John and Paul Church",
-    "departures": 87,
-    "lng": -8.86647,
-    "lat": 52.70946
+    "id": "8360B609511",
+    "name": "Bunratty",
+    "departures": 85,
+    "lng": -8.81551,
+    "lat": 52.69833
+   },
+   {
+    "id": "8360B603111",
+    "name": "Castlewood",
+    "departures": 81,
+    "lng": -8.98161,
+    "lat": 52.8367
    }
   ],
   "shelter": {
@@ -205,35 +205,35 @@
    {
     "id": "8380B245791",
     "name": "IDA Ovens",
-    "departures": 171,
+    "departures": 129,
     "lng": -8.63865,
     "lat": 51.87687
    },
    {
     "id": "8380B245341",
     "name": "Carrigaline",
-    "departures": 111,
+    "departures": 84,
     "lng": -8.39251,
     "lat": 51.8132
    },
    {
     "id": "8380B245271",
     "name": "Cork Road",
-    "departures": 111,
+    "departures": 84,
     "lng": -8.3916,
     "lat": 51.81817
    },
    {
     "id": "8380B245011",
     "name": "Glenwood",
-    "departures": 110,
+    "departures": 83,
     "lng": -8.39229,
     "lat": 51.82085
    },
    {
     "id": "8380B245021",
     "name": "Cork Road",
-    "departures": 110,
+    "departures": 83,
     "lng": -8.39145,
     "lat": 51.81819
    }
@@ -269,37 +269,37 @@
    {
     "id": "8370B2508401",
     "name": "City Hall",
-    "departures": 468,
+    "departures": 363,
     "lng": -8.46586,
     "lat": 51.89643
    },
    {
     "id": "8370B2409201",
     "name": "George's Quay",
-    "departures": 349,
+    "departures": 269,
     "lng": -8.47071,
     "lat": 51.895
    },
    {
     "id": "8370B216581",
     "name": "MacCurtain Street",
-    "departures": 270,
+    "departures": 210,
     "lng": -8.46692,
     "lat": 51.90143
    },
    {
     "id": "8370B2401301",
     "name": "Mardyke Walk",
-    "departures": 254,
+    "departures": 196,
     "lng": -8.48828,
     "lat": 51.89664
    },
    {
-    "id": "8370B2405701",
-    "name": "Victoria Cross",
-    "departures": 205,
-    "lng": -8.50582,
-    "lat": 51.89229
+    "id": "8370B2414401",
+    "name": "Bellair Estate",
+    "departures": 157,
+    "lng": -8.45716,
+    "lat": 51.88832
    }
   ],
   "shelter": {
@@ -333,35 +333,35 @@
    {
     "id": "8530LL10831",
     "name": "Letterkenny Bus Station",
-    "departures": 57,
+    "departures": 47,
     "lng": -7.72864,
     "lat": 54.95414
    },
    {
     "id": "8530B1558201",
     "name": "Donegal",
-    "departures": 53,
+    "departures": 41,
     "lng": -8.11077,
     "lat": 54.65386
    },
    {
     "id": "8530B1559601",
     "name": "ATU Letterkenny",
-    "departures": 45,
+    "departures": 35,
     "lng": -7.72142,
     "lat": 54.95085
    },
    {
     "id": "8530B1558401",
     "name": "Letterkenny Bus Station",
-    "departures": 41,
+    "departures": 32,
     "lng": -7.72844,
     "lat": 54.95372
    },
    {
     "id": "8530B140811",
     "name": "Ballyshannon",
-    "departures": 39,
+    "departures": 30,
     "lng": -8.18971,
     "lat": 54.50094
    }
@@ -397,37 +397,37 @@
    {
     "id": "8220DB000747",
     "name": "Kildare Street",
-    "departures": 878,
+    "departures": 666,
     "lng": -6.25572,
     "lat": 53.33993
    },
    {
     "id": "8220DB000515",
     "name": "Five Lamps",
-    "departures": 716,
+    "departures": 549,
     "lng": -6.2472,
     "lat": 53.35439
    },
    {
     "id": "8220DB000786",
     "name": "Leeson Street Lower",
-    "departures": 704,
+    "departures": 539,
     "lng": -6.25612,
     "lat": 53.33513
    },
    {
     "id": "8220DB000522",
     "name": "Fairview",
-    "departures": 700,
+    "departures": 537,
     "lng": -6.2356,
     "lat": 53.36321
    },
    {
-    "id": "8220DB000400",
-    "name": "Shaw Street",
-    "departures": 631,
-    "lng": -6.25339,
-    "lat": 53.34485
+    "id": "8220DB007453",
+    "name": "Arran Quay",
+    "departures": 494,
+    "lng": -6.27838,
+    "lat": 53.34634
    }
   ],
   "shelter": {
@@ -461,35 +461,35 @@
    {
     "id": "8250DB002035",
     "name": "Crofton Road",
-    "departures": 385,
+    "departures": 297,
     "lng": -6.14267,
     "lat": 53.29577
    },
    {
     "id": "8250DB002036",
     "name": "Crofton Avenue",
-    "departures": 385,
+    "departures": 297,
     "lng": -6.13821,
     "lat": 53.29579
    },
    {
     "id": "8250DB002041",
     "name": "St Michael's Hosp",
-    "departures": 365,
+    "departures": 281,
     "lng": -6.13923,
     "lat": 53.2936
    },
    {
     "id": "8250DB000461",
     "name": "Stillorgan Pk Hotel",
-    "departures": 329,
+    "departures": 257,
     "lng": -6.20354,
     "lat": 53.2948
    },
    {
     "id": "8250DB002039",
     "name": "Dun Laoghaire Stn",
-    "departures": 310,
+    "departures": 238,
     "lng": -6.1349,
     "lat": 53.29489
    }
@@ -525,35 +525,35 @@
    {
     "id": "8240DB003669",
     "name": "Aircraft Hangars",
-    "departures": 373,
+    "departures": 291,
     "lng": -6.23508,
     "lat": 53.42847
    },
    {
     "id": "8240DB005053",
     "name": "Toberbunny",
-    "departures": 353,
+    "departures": 273,
     "lng": -6.23465,
     "lat": 53.41964
    },
    {
     "id": "8240DB001630",
     "name": "ALSAA Sports Club",
-    "departures": 342,
+    "departures": 267,
     "lng": -6.23189,
     "lat": 53.42187
    },
    {
     "id": "8240DB001628",
     "name": "Collinstown Business Park",
-    "departures": 299,
+    "departures": 238,
     "lng": -6.23908,
     "lat": 53.41371
    },
    {
     "id": "8240DB006366",
     "name": "Century Business Park",
-    "departures": 289,
+    "departures": 222,
     "lng": -6.30135,
     "lat": 53.40265
    }
@@ -589,37 +589,37 @@
    {
     "id": "8460B555461",
     "name": "Medtronic",
-    "departures": 95,
+    "departures": 74,
     "lng": -8.99242,
     "lat": 53.30108
    },
    {
-    "id": "8470B6311301",
-    "name": "Clarinbridge",
-    "departures": 30,
-    "lng": -8.88077,
-    "lat": 53.22862
-   },
-   {
-    "id": "8470B577661",
-    "name": "Clarinbridge",
-    "departures": 30,
-    "lng": -8.88058,
-    "lat": 53.22899
+    "id": "8470B5318401",
+    "name": "An Chreig Bhuí",
+    "departures": 27,
+    "lng": -8.96209,
+    "lat": 53.33161
    },
    {
     "id": "8470B530181",
     "name": "Leacht Seoirse",
-    "departures": 26,
+    "departures": 27,
     "lng": -8.93159,
     "lat": 53.35631
    },
    {
     "id": "8470B533631",
     "name": "Leacht Seoirse",
-    "departures": 26,
+    "departures": 27,
     "lng": -8.93127,
     "lat": 53.35681
+   },
+   {
+    "id": "8470B530351",
+    "name": "An Cillín",
+    "departures": 26,
+    "lng": -8.98643,
+    "lat": 53.31311
    }
   ],
   "shelter": {
@@ -651,39 +651,39 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8460B5230201",
-    "name": "Saint Francis Street",
-    "departures": 214,
-    "lng": -9.05381,
-    "lat": 53.27531
-   },
-   {
     "id": "8460B5225901",
     "name": "Saint Francis Street",
-    "departures": 212,
+    "departures": 181,
     "lng": -9.05329,
     "lat": 53.27504
    },
    {
+    "id": "8460B5230201",
+    "name": "Saint Francis Street",
+    "departures": 181,
+    "lng": -9.05381,
+    "lat": 53.27531
+   },
+   {
+    "id": "8460B5230301",
+    "name": "University South",
+    "departures": 156,
+    "lng": -9.06118,
+    "lat": 53.27639
+   },
+   {
     "id": "8460B5232101",
     "name": "Bóthar Bhreandán Uí Eithir",
-    "departures": 195,
+    "departures": 153,
     "lng": -9.04664,
     "lat": 53.27627
    },
    {
-    "id": "8460B5232301",
-    "name": "College Road",
-    "departures": 187,
-    "lng": -9.04139,
-    "lat": 53.27667
-   },
-   {
-    "id": "8460B5232401",
-    "name": "Dexcom Stadium",
-    "departures": 187,
-    "lng": -9.03778,
-    "lat": 53.27922
+    "id": "8460B5231801",
+    "name": "Galway Cathedral",
+    "departures": 149,
+    "lng": -9.05817,
+    "lat": 53.27583
    }
   ],
   "shelter": {
@@ -717,35 +717,35 @@
    {
     "id": "8390B6350701",
     "name": "University Hospital Kerry",
-    "departures": 43,
+    "departures": 34,
     "lng": -9.68422,
     "lat": 52.26754
    },
    {
-    "id": "8390B3357401",
-    "name": "Rock Road",
-    "departures": 38,
-    "lng": -9.51561,
-    "lat": 52.06774
-   },
-   {
     "id": "8390B335761",
     "name": "Farranfore",
-    "departures": 37,
+    "departures": 33,
     "lng": -9.55069,
     "lat": 52.17233
    },
    {
+    "id": "8390B3357401",
+    "name": "Rock Road",
+    "departures": 30,
+    "lng": -9.51561,
+    "lat": 52.06774
+   },
+   {
     "id": "8390B3577001",
     "name": "Farranfore",
-    "departures": 30,
+    "departures": 26,
     "lng": -9.55062,
     "lat": 52.17249
    },
    {
     "id": "8390B6343201",
     "name": "MTU Kerry South",
-    "departures": 29,
+    "departures": 22,
     "lng": -9.68642,
     "lat": 52.27157
    }
@@ -781,35 +781,35 @@
    {
     "id": "8260DB003958",
     "name": "Leixlip Main St",
-    "departures": 139,
+    "departures": 113,
     "lng": -6.49081,
     "lat": 53.3636
    },
    {
-    "id": "8260DB07758",
-    "name": "Leixlip Village",
-    "departures": 130,
-    "lng": -6.49086,
-    "lat": 53.36364
-   },
-   {
     "id": "8260DB003918",
     "name": "Old Greenfield",
-    "departures": 129,
+    "departures": 102,
     "lng": -6.58742,
     "lat": 53.37645
    },
    {
+    "id": "8260DB07758",
+    "name": "Leixlip Village",
+    "departures": 101,
+    "lng": -6.49086,
+    "lat": 53.36364
+   },
+   {
     "id": "8260DB003922",
     "name": "Crodaun Forest Park",
-    "departures": 127,
+    "departures": 98,
     "lng": -6.54685,
     "lat": 53.35538
    },
    {
     "id": "8260DB003923",
     "name": "Thornhill",
-    "departures": 127,
+    "departures": 98,
     "lng": -6.54656,
     "lat": 53.35208
    }
@@ -845,7 +845,7 @@
    {
     "id": "8270CD10286",
     "name": "John Street Lower",
-    "departures": 87,
+    "departures": 84,
     "lng": -7.24818,
     "lat": 52.65342
    },
@@ -897,7 +897,7 @@
  },
  {
   "county": "Laois",
-  "stops": 224,
+  "stops": 226,
   "surveyed": 190,
   "bbox": [
    -7.67734,
@@ -909,35 +909,35 @@
    {
     "id": "828000017",
     "name": "Market Square",
-    "departures": 93,
+    "departures": 103,
     "lng": -7.30266,
     "lat": 53.03438
    },
    {
     "id": "828000016",
     "name": "Market Square",
-    "departures": 84,
+    "departures": 96,
     "lng": -7.30294,
     "lat": 53.03446
    },
    {
     "id": "8280B160141",
     "name": "Portlaoise Station",
-    "departures": 83,
+    "departures": 95,
     "lng": -7.30446,
     "lat": 53.03607
    },
    {
     "id": "8280B160121",
     "name": "Kellyville Park",
-    "departures": 78,
+    "departures": 91,
     "lng": -7.3003,
     "lat": 53.03263
    },
    {
     "id": "8280B160321",
     "name": "Portlaoise Station",
-    "departures": 78,
+    "departures": 91,
     "lng": -7.30427,
     "lat": 53.03602
    }
@@ -971,39 +971,39 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8480B6310401",
-    "name": "Manorhamilton",
-    "departures": 15,
-    "lng": -8.17633,
-    "lat": 54.30517
-   },
-   {
     "id": "8480B5561701",
     "name": "Aghamore",
-    "departures": 14,
+    "departures": 11,
     "lng": -7.95651,
     "lat": 53.90132
    },
    {
+    "id": "8480B6310401",
+    "name": "Manorhamilton",
+    "departures": 11,
+    "lng": -8.17633,
+    "lat": 54.30517
+   },
+   {
     "id": "8480B556311",
     "name": "Aghamore",
-    "departures": 13,
+    "departures": 10,
     "lng": -7.95616,
     "lat": 53.9013
    },
    {
-    "id": "8480B5590101",
-    "name": "Ballinamore",
-    "departures": 12,
-    "lng": -7.80253,
-    "lat": 54.05231
+    "id": "8480B5572001",
+    "name": "Fenagh",
+    "departures": 10,
+    "lng": -7.83434,
+    "lat": 54.02015
    },
    {
-    "id": "848000003",
-    "name": "Drumshanbo Business Park",
-    "departures": 12,
-    "lng": -8.04115,
-    "lat": 54.04623
+    "id": "8480B5590101",
+    "name": "Ballinamore",
+    "departures": 10,
+    "lng": -7.80253,
+    "lat": 54.05231
    }
   ],
   "shelter": {
@@ -1037,35 +1037,35 @@
    {
     "id": "8400B6071101",
     "name": "William Street",
-    "departures": 224,
+    "departures": 174,
     "lng": -8.62544,
     "lat": 52.6634
    },
    {
-    "id": "8400B6076101",
-    "name": "Plassey Village",
-    "departures": 172,
-    "lng": -8.57495,
-    "lat": 52.66898
-   },
-   {
     "id": "8400B6073201",
     "name": "Roches Street",
-    "departures": 170,
+    "departures": 133,
     "lng": -8.62766,
     "lat": 52.66203
    },
    {
+    "id": "8400B6076101",
+    "name": "Plassey Village",
+    "departures": 133,
+    "lng": -8.57495,
+    "lat": 52.66898
+   },
+   {
     "id": "8400B635041",
     "name": "Limerick Colbert Station",
-    "departures": 156,
+    "departures": 122,
     "lng": -8.62424,
     "lat": 52.65897
    },
    {
     "id": "8400B6083201",
     "name": "Upper Gerald Griffin Street",
-    "departures": 148,
+    "departures": 115,
     "lng": -8.62272,
     "lat": 52.6605
    }
@@ -1101,37 +1101,37 @@
    {
     "id": "8290B1357701",
     "name": "Longford Station",
-    "departures": 63,
+    "departures": 48,
     "lng": -7.79602,
     "lat": 53.72439
    },
    {
     "id": "829000012",
     "name": "Ballymahon Street",
-    "departures": 26,
+    "departures": 20,
     "lng": -7.80005,
     "lat": 53.72671
    },
    {
-    "id": "8290B104951",
-    "name": "Granard",
-    "departures": 19,
-    "lng": -7.49628,
-    "lat": 53.77732
-   },
-   {
     "id": "8290B1416701",
     "name": "Saint Joseph's Care Centre",
-    "departures": 18,
+    "departures": 14,
     "lng": -7.78484,
     "lat": 53.7246
    },
    {
     "id": "8290B104421",
     "name": "Edgeworthstown",
-    "departures": 18,
+    "departures": 14,
     "lng": -7.61101,
     "lat": 53.69671
+   },
+   {
+    "id": "8290B131141",
+    "name": "Edgeworthstown",
+    "departures": 14,
+    "lng": -7.61113,
+    "lat": 53.69677
    }
   ],
   "shelter": {
@@ -1153,7 +1153,7 @@
  },
  {
   "county": "Louth",
-  "stops": 409,
+  "stops": 416,
   "surveyed": 353,
   "bbox": [
    -6.58932,
@@ -1165,35 +1165,35 @@
    {
     "id": "8300B1359501",
     "name": "Drogheda Bus Station",
-    "departures": 250,
+    "departures": 194,
     "lng": -6.35339,
     "lat": 53.71172
    },
    {
     "id": "8300B1050901",
     "name": "Dundalk Bus Station",
-    "departures": 186,
+    "departures": 143,
     "lng": -6.40413,
     "lat": 54.00532
    },
    {
     "id": "8300B139141",
     "name": "George's Street",
-    "departures": 172,
+    "departures": 140,
     "lng": -6.35728,
     "lat": 53.71659
    },
    {
     "id": "8300B106511",
     "name": "Drogheda Hospital",
-    "departures": 141,
+    "departures": 111,
     "lng": -6.35449,
     "lat": 53.72328
    },
    {
     "id": "8300B106501",
     "name": "Drogheda Hospital",
-    "departures": 124,
+    "departures": 97,
     "lng": -6.3543,
     "lat": 53.72334
    }
@@ -1229,37 +1229,37 @@
    {
     "id": "8490B151051",
     "name": "Claremorris",
-    "departures": 35,
+    "departures": 31,
     "lng": -8.99793,
     "lat": 53.72144
    },
    {
     "id": "8490B5557101",
     "name": "Westport",
-    "departures": 23,
+    "departures": 18,
     "lng": -9.52062,
     "lat": 53.79865
    },
    {
     "id": "8490B141641",
     "name": "Charlestown",
-    "departures": 20,
+    "departures": 16,
     "lng": -8.79486,
     "lat": 53.96397
    },
    {
-    "id": "8490B141761",
-    "name": "Swinford",
-    "departures": 19,
-    "lng": -8.95011,
-    "lat": 53.94375
-   },
-   {
     "id": "8490B151011",
     "name": "Westport",
-    "departures": 18,
+    "departures": 15,
     "lng": -9.51981,
     "lat": 53.79889
+   },
+   {
+    "id": "8490B141761",
+    "name": "Swinford",
+    "departures": 15,
+    "lng": -8.95011,
+    "lat": 53.94375
    }
   ],
   "shelter": {
@@ -1281,7 +1281,7 @@
  },
  {
   "county": "Meath",
-  "stops": 555,
+  "stops": 558,
   "surveyed": 504,
   "bbox": [
    -7.16245,
@@ -1291,37 +1291,37 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8300B111481",
-    "name": "Drogheda Grammar School",
-    "departures": 150,
-    "lng": -6.30516,
-    "lat": 53.7191
-   },
-   {
     "id": "8310B1009801",
     "name": "Tudor Grove",
-    "departures": 148,
+    "departures": 116,
     "lng": -6.40194,
     "lat": 53.51375
    },
    {
+    "id": "8300B111481",
+    "name": "Drogheda Grammar School",
+    "departures": 115,
+    "lng": -6.30516,
+    "lat": 53.7191
+   },
+   {
     "id": "8310B1009901",
     "name": "Johnswood Court",
-    "departures": 146,
+    "departures": 114,
     "lng": -6.40627,
     "lat": 53.51631
    },
    {
     "id": "8310B1009601",
     "name": "Alderbrook",
-    "departures": 142,
+    "departures": 111,
     "lng": -6.39192,
     "lat": 53.5049
    },
    {
     "id": "8310B1012201",
     "name": "Bourne Avenue",
-    "departures": 140,
+    "departures": 110,
     "lng": -6.39594,
     "lat": 53.50867
    }
@@ -1357,35 +1357,35 @@
    {
     "id": "8540B1559201",
     "name": "Monaghan Bus Station",
-    "departures": 77,
+    "departures": 60,
     "lng": -6.9691,
     "lat": 54.25222
    },
    {
     "id": "8540B601221",
     "name": "Carrickmacross N2",
-    "departures": 48,
+    "departures": 41,
     "lng": -6.70193,
     "lat": 53.97101
    },
    {
     "id": "8540LL10179",
     "name": "North Road",
-    "departures": 38,
+    "departures": 29,
     "lng": -6.97108,
     "lat": 54.24925
    },
    {
     "id": "8540LL10178",
     "name": "Dawson Street",
-    "departures": 26,
+    "departures": 20,
     "lng": -6.97113,
     "lat": 54.24676
    },
    {
     "id": "8540B152471",
     "name": "Emyvale",
-    "departures": 19,
+    "departures": 15,
     "lng": -6.95944,
     "lat": 54.34045
    }
@@ -1419,39 +1419,39 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8320B102921",
-    "name": "Tullamore",
-    "departures": 44,
-    "lng": -7.49159,
-    "lat": 53.27715
-   },
-   {
     "id": "8320B104531",
     "name": "Tullamore",
-    "departures": 42,
+    "departures": 33,
     "lng": -7.49164,
     "lat": 53.27684
    },
    {
-    "id": "8320B1359601",
-    "name": "Edenderry Shopping Centre",
-    "departures": 33,
-    "lng": -7.05857,
-    "lat": 53.34349
+    "id": "8320B102921",
+    "name": "Tullamore",
+    "departures": 32,
+    "lng": -7.49159,
+    "lat": 53.27715
    },
    {
     "id": "8320B1521001",
     "name": "Birr",
-    "departures": 30,
+    "departures": 23,
     "lng": -7.9108,
     "lat": 53.09611
    },
    {
-    "id": "8320B1028001",
-    "name": "Kishawanny Bridge",
-    "departures": 30,
-    "lng": -7.03196,
-    "lat": 53.34697
+    "id": "832000068",
+    "name": "Tullamore Hospital",
+    "departures": 22,
+    "lng": -7.4919,
+    "lat": 53.28268
+   },
+   {
+    "id": "832000039",
+    "name": "Tullamore Hospital",
+    "departures": 20,
+    "lng": -7.49041,
+    "lat": 53.28289
    }
   ],
   "shelter": {
@@ -1485,35 +1485,35 @@
    {
     "id": "8330B5001301",
     "name": "Orwell Grove",
-    "departures": 57,
+    "departures": 46,
     "lng": -7.97236,
     "lat": 53.42267
    },
    {
     "id": "8500B455431",
     "name": "Bellanamullia",
-    "departures": 53,
+    "departures": 42,
     "lng": -8.01887,
     "lat": 53.42704
    },
    {
     "id": "8500B455441",
     "name": "Millcross Road",
-    "departures": 53,
+    "departures": 42,
     "lng": -8.01107,
     "lat": 53.42634
    },
    {
     "id": "8500B455451",
     "name": "Monksfield",
-    "departures": 53,
+    "departures": 42,
     "lng": -8.00355,
     "lat": 53.42545
    },
    {
     "id": "8500B455741",
     "name": "Danesfort",
-    "departures": 53,
+    "departures": 42,
     "lng": -7.97865,
     "lat": 53.4197
    }
@@ -1549,35 +1549,35 @@
    {
     "id": "8510B558781",
     "name": "Sligo University Hospital",
-    "departures": 110,
+    "departures": 86,
     "lng": -8.46369,
     "lat": 54.27329
    },
    {
     "id": "8510B5543101",
     "name": "Sligo Bus Station",
-    "departures": 60,
+    "departures": 46,
     "lng": -8.48232,
     "lat": 54.27134
    },
    {
     "id": "8510B5550801",
     "name": "Sligo Bus Station",
-    "departures": 55,
+    "departures": 43,
     "lng": -8.4825,
     "lat": 54.27172
    },
    {
     "id": "8510B5520701",
     "name": "Clarion Road",
-    "departures": 53,
+    "departures": 42,
     "lng": -8.45903,
     "lat": 54.27955
    },
    {
     "id": "8510B5584701",
     "name": "Clarion Road",
-    "departures": 53,
+    "departures": 42,
     "lng": -8.45936,
     "lat": 54.27983
    }
@@ -1611,37 +1611,37 @@
   ],
   "busy_no_shelter": [
    {
-    "id": "8230DB004640",
-    "name": "Tallaght Hospital",
-    "departures": 426,
-    "lng": -6.37397,
-    "lat": 53.28933
-   },
-   {
     "id": "8230DB005008",
     "name": "Belgard Square North",
-    "departures": 425,
+    "departures": 329,
     "lng": -6.36936,
     "lat": 53.29045
    },
    {
+    "id": "8230DB004640",
+    "name": "Tallaght Hospital",
+    "departures": 329,
+    "lng": -6.37397,
+    "lat": 53.28933
+   },
+   {
     "id": "8230DB002349",
     "name": "Alderwood",
-    "departures": 380,
+    "departures": 295,
     "lng": -6.37847,
     "lat": 53.28503
    },
    {
     "id": "8230DB002351",
     "name": "Maplewood",
-    "departures": 380,
+    "departures": 295,
     "lng": -6.38453,
     "lat": 53.28321
    },
    {
     "id": "8230DB002557",
     "name": "Tallaght Village",
-    "departures": 354,
+    "departures": 274,
     "lng": -6.36328,
     "lat": 53.28851
    }
@@ -1665,7 +1665,7 @@
  },
  {
   "county": "Tipperary",
-  "stops": 358,
+  "stops": 359,
   "surveyed": 270,
   "bbox": [
    -8.45316,
@@ -1677,35 +1677,35 @@
    {
     "id": "8430LL10606",
     "name": "Tesco Clonmel",
-    "departures": 71,
+    "departures": 57,
     "lng": -7.69215,
     "lat": 52.36202
    },
    {
     "id": "8430B331911",
     "name": "Clonmel Showgrounds",
-    "departures": 57,
+    "departures": 46,
     "lng": -7.69264,
     "lat": 52.35504
    },
    {
     "id": "8430B331871",
     "name": "Tipperary University Hospital",
-    "departures": 48,
+    "departures": 38,
     "lng": -7.71165,
     "lat": 52.35416
    },
    {
     "id": "8430B331881",
     "name": "Tipperary University Hospital",
-    "departures": 43,
+    "departures": 34,
     "lng": -7.71177,
     "lat": 52.35405
    },
    {
     "id": "8420B155481",
     "name": "Nenagh",
-    "departures": 37,
+    "departures": 32,
     "lng": -8.19884,
     "lat": 52.86428
    }
@@ -1729,7 +1729,7 @@
  },
  {
   "county": "Unknown",
-  "stops": 121,
+  "stops": 122,
   "surveyed": 17,
   "bbox": [
    -9.65104,
@@ -1741,28 +1741,28 @@
    {
     "id": "8240DB000691",
     "name": "The Moorings",
-    "departures": 40,
+    "departures": 31,
     "lng": -6.10224,
     "lat": 53.38142
    },
    {
     "id": "8510B558461",
     "name": "Rosses Point Promenade",
-    "departures": 31,
+    "departures": 24,
     "lng": -8.55721,
     "lat": 54.30516
    },
    {
     "id": "853000003",
     "name": "Cockhill Road",
-    "departures": 22,
+    "departures": 21,
     "lng": -7.45585,
     "lat": 55.13835
    },
    {
     "id": "8530LL10737",
     "name": "Buncrana",
-    "departures": 22,
+    "departures": 20,
     "lng": -7.45648,
     "lat": 55.13616
    },
@@ -1805,35 +1805,35 @@
    {
     "id": "8440B352041",
     "name": "The Mall",
-    "departures": 197,
+    "departures": 154,
     "lng": -7.10642,
     "lat": 52.25966
    },
    {
     "id": "8440B352551",
     "name": "The Mall",
-    "departures": 197,
+    "departures": 154,
     "lng": -7.10658,
     "lat": 52.25972
    },
    {
     "id": "8440B3525301",
     "name": "SETU College Street",
-    "departures": 143,
+    "departures": 117,
     "lng": -7.11542,
     "lat": 52.25331
    },
    {
     "id": "8440B3525901",
     "name": "Waterford Bus Station",
-    "departures": 132,
+    "departures": 106,
     "lng": -7.11621,
     "lat": 52.26311
    },
    {
     "id": "8440B352061",
     "name": "Railway Square",
-    "departures": 120,
+    "departures": 94,
     "lng": -7.11217,
     "lat": 52.25657
    }
@@ -1869,37 +1869,37 @@
    {
     "id": "8330B1357601",
     "name": "Mullingar Castle Street",
-    "departures": 119,
+    "departures": 127,
     "lng": -7.34004,
     "lat": 53.52651
    },
    {
-    "id": "8330B555391",
-    "name": "TUS East Campus",
-    "departures": 104,
-    "lng": -7.89871,
-    "lat": 53.41526
-   },
-   {
-    "id": "8330B1357501",
-    "name": "Austin Friars Street",
-    "departures": 88,
-    "lng": -7.33762,
-    "lat": 53.526
-   },
-   {
     "id": "833000006",
     "name": "Regional Hospital",
-    "departures": 88,
+    "departures": 99,
     "lng": -7.34908,
     "lat": 53.53297
    },
    {
     "id": "8330PB14108",
     "name": "Mullingar Castle Street",
-    "departures": 87,
+    "departures": 98,
     "lng": -7.33994,
     "lat": 53.5266
+   },
+   {
+    "id": "8330LL00008",
+    "name": "Regional Hospital",
+    "departures": 95,
+    "lng": -7.34981,
+    "lat": 53.5334
+   },
+   {
+    "id": "8330PB14115",
+    "name": "Primary Care Centre",
+    "departures": 93,
+    "lng": -7.34431,
+    "lat": 53.52979
    }
   ],
   "shelter": {
@@ -1933,35 +1933,35 @@
    {
     "id": "8340LL10365",
     "name": "Wexford O'Hanrahan Station",
-    "departures": 131,
+    "departures": 106,
     "lng": -6.46447,
     "lat": 52.3427
    },
    {
     "id": "8340B3555201",
     "name": "Enniscorthy",
-    "departures": 114,
+    "departures": 98,
     "lng": -6.56432,
     "lat": 52.50149
    },
    {
     "id": "8340B3555301",
     "name": "Gorey Main Street",
-    "departures": 55,
+    "departures": 48,
     "lng": -6.29505,
     "lat": 52.67552
    },
    {
     "id": "8340B355121",
     "name": "Gorey Main Street",
-    "departures": 52,
+    "departures": 46,
     "lng": -6.29511,
     "lat": 52.67558
    },
    {
     "id": "8340LL10366",
     "name": "Wexford O'Hanrahan Station",
-    "departures": 39,
+    "departures": 38,
     "lng": -6.4651,
     "lat": 52.34319
    }
@@ -1997,37 +1997,37 @@
    {
     "id": "8350DB004132",
     "name": "Bray Main Street",
-    "departures": 315,
+    "departures": 239,
     "lng": -6.11,
     "lat": 53.2023
    },
    {
     "id": "8350DB004151",
     "name": "Bray Main Street",
-    "departures": 290,
+    "departures": 222,
     "lng": -6.11055,
     "lat": 53.20187
    },
    {
     "id": "8350DB004156",
     "name": "Seymour Road",
-    "departures": 256,
+    "departures": 199,
     "lng": -6.10361,
     "lat": 53.20497
    },
    {
     "id": "8350DB004175",
     "name": "St Fergal's Church",
-    "departures": 241,
+    "departures": 183,
     "lng": -6.12615,
     "lat": 53.18905
    },
    {
-    "id": "8350DB007294",
-    "name": "Cornerstone Church",
-    "departures": 239,
-    "lng": -6.10925,
-    "lat": 53.20472
+    "id": "8350DB004130",
+    "name": "Castle Street",
+    "departures": 180,
+    "lng": -6.11351,
+    "lat": 53.20728
    }
   ],
   "shelter": {
