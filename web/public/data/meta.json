@@ -1,36 +1,36 @@
 {
- "built": "2026-12-21T14:23:45+00:00",
+ "built": "2026-12-28T15:42:10+00:00",
  "stops": 16332,
  "surveyed": 13992,
  "sources": {
   "naptan_stop_points.csv": {
    "url": "https://www.transportforireland.ie/transitData/Data/NaPTAN_Stop_Points.csv",
-   "fetched": "2026-12-21T14:22:21+00:00",
+   "fetched": "2026-12-28T15:41:29+00:00",
    "last_modified": "Sat, 12 Dec 2026 01:13:14 GMT"
   },
   "ptims.zip": {
    "url": "https://www.transportforireland.ie/transitData/Data/ptims.zip",
-   "fetched": "2026-12-21T14:23:02+00:00",
+   "fetched": "2026-12-28T15:41:32+00:00",
    "last_modified": "Fri, 04 Dec 2026 13:43:34 GMT"
   },
   "gtfs_all.zip": {
    "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
-   "fetched": "2026-12-21T14:23:28+00:00",
-   "last_modified": "Sun, 20 Dec 2026 23:15:43 GMT"
+   "fetched": "2026-12-28T15:41:46+00:00",
+   "last_modified": "Sun, 27 Dec 2026 23:20:17 GMT"
   },
   "admin_areas.geojson": {
    "url": "https://services-eu1.arcgis.com/FH5XCsx8rYXqnjF5/arcgis/rest/services/Administrative_Areas___OSi_National_Statutory_Boundaries___Generalised_20m/FeatureServer/0",
-   "fetched": "2026-12-21T14:23:31+00:00",
+   "fetched": "2026-12-28T15:41:49+00:00",
    "last_modified": null
   },
   "leas.geojson": {
    "url": "https://services-eu1.arcgis.com/FH5XCsx8rYXqnjF5/arcgis/rest/services/Local_Electoral_Areas___OSi_National_Statutory_Boundaries___Generalised_20m/FeatureServer/0",
-   "fetched": "2026-12-21T14:23:34+00:00",
+   "fetched": "2026-12-28T15:41:52+00:00",
    "last_modified": null
   },
   "urban_areas.geojson": {
    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/Urban_Areas_National_Statistical_Boundaries_2022_Generalised_20m/FeatureServer/5",
-   "fetched": "2026-12-21T14:23:36+00:00",
+   "fetched": "2026-12-28T15:41:54+00:00",
    "last_modified": null
   }
  }
